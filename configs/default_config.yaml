@@ -1,0 +1,31 @@
+# Project Configuration
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  interim_dir: "data/interim"
+  external_dir: "data/external"
+  columns:
+    id: "int64"
+    name: "str"
+    category: "str"
+    value: "float64"
+    date: "date"
+    score: "float64"
+
+loader:
+  chunk_size: 100000
+  encodings:
+    - "utf-8"
+    - "gbk"
+    - "latin-1"
+    - "cp1252"
+  on_bad_lines: "warn"
+  low_memory: false
+  n_threads: null  # null = auto-detect
+
+logging:
+  log_dir: "logs"
+  log_level: "INFO"
+  console_output: true
+  file_output: true

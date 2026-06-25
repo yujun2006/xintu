@@ -1,0 +1,21 @@
+id,name,category,value,date,score
+1,Product A,Electronics,150.5,2024-01-15,85
+2,Product B,Clothing,89.99,2024-01-16,92
+3,Product C,Electronics,299.0,2024-01-17,88
+4,Product D,Home,45.5,2024-01-18,78
+5,Product E,Clothing,75.25,2024-01-19,88
+6,Product F,Electronics,199.99,2024-01-20,95
+7,Product G,Home,120.0,2024-01-21,82
+8,Product H,Clothing,65.5,2024-01-22,82
+9,Product I,Electronics,180.0,2024-01-23,90
+10,Product J,Home,89.99,2024-01-24,75
+11,Product K,Electronics,250.0,2024-01-25,91
+12,Product L,Clothing,95.5,2024-01-26,87
+13,Product M,Food,30.0,2024-01-27,79
+14,Product N,Electronics,175.75,2024-01-28,93
+15,Product O,Clothing,85.0,2024-01-29,84
+16,Product P,Food,42.5,2024-01-30,86
+17,Product Q,Electronics,220.0,2024-01-31,90
+18,Product R,Clothing,110.25,2024-02-01,82
+19,Product S,Food,55.0,2024-02-02,77
+20,Product T,Electronics,300.0,2024-02-03,94
